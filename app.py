@@ -2,7 +2,7 @@ import streamlit as st
 from process import processURL, getAnswer
 
 st.set_page_config(page_title="RAG QA", layout="centered")
-st.title("📄🔍 RAG App: Ask your Database")
+st.title("📄🔍 RAG App: Ask your Website")
 
 # Initialize session state
 if "vectorstore" not in st.session_state:
